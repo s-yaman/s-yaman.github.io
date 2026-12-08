@@ -5,13 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>UK Tax Calculator</title>
 <style>
-  :root { --bg: #ffffff; --fg: #1d1d1f; --muted: #5c5c66; --line: #c9c9cf; --red: #b3000f; --card: #f6f6f8; --highlight: #fbe3e6; }
+  :root { --bg: #ffffff; --fg: #1d1d1f; --muted: #5c5c66; --line: #c9c9cf; --red: purple; --card: #FFFACD; --highlight: #FFF44F; }
   @media (prefers-color-scheme: dark) {
     :root { --bg: #17171a; --fg: #ececf0; --muted: #a3a3ad; --line: #44444c; --card: #202024; --red: #e30a17; --highlight: #4a1a20; }
   }
   * { box-sizing: border-box; }
   body {
-    margin: 0; padding: 64px 24px 24px; background: var(--bg); color: var(--fg);
+    margin: 0; padding: 64px 24px 24px; background: black; color: black;
     font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
   }
   .home-btn {
@@ -20,35 +20,35 @@
     font: 600 0.9rem system-ui, -apple-system, "Segoe UI", sans-serif; text-decoration: none;
   }
   .home-btn:hover { background: #FFF44F; color: purple; }
-  .home-btn:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible { outline: 3px solid var(--red); outline-offset: 2px; }
+  .home-btn:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible { outline: 3px solid purple; outline-offset: 2px; }
   main { max-width: 600px; margin: 0 auto; }
   h1 { margin: 0 0 8px; color: var(--red); font-size: 1.9rem; text-align: center; }
   .note { margin: 0 0 24px; color: var(--muted); font-size: 0.95rem; text-align: center; }
   label { display: block; margin-bottom: 6px; font-weight: 600; }
   .group { margin-bottom: 4px; }
   .field { position: relative; }
-  .field .symbol { position: absolute; left: 12px; top: 50%; transform: translateY(-50%); color: var(--muted); pointer-events: none; }
+  .field .symbol { position: absolute; left: 12px; top: 50%; transform: translateY(-50%); color: black; pointer-events: none; }
   input[type="text"], select {
     width: 100%; padding: 12px; font-size: 1.1rem;
-    border: 1.5px solid var(--line); border-radius: 6px; background: var(--bg); color: var(--fg);
+    border: 1.5px solid var(--line); border-radius: 6px; background: #FFF44F; color: purple;
   }
   input[type="text"] { padding-left: 28px; }
-  input[aria-invalid="true"], select[aria-invalid="true"] { border-color: var(--red); }
-  .error { min-height: 1.4em; margin: 6px 0 8px; color: var(--red); font-size: 0.9rem; }
-  .hint { display: block; margin: 4px 0 0; color: var(--muted); font-size: 0.8rem; }
+  input[aria-invalid="true"], select[aria-invalid="true"] { border-color: black; }
+  .error { min-height: 1.4em; margin: 6px 0 8px; color: purple; font-size: 0.9rem; }
+  .hint { display: block; margin: 4px 0 0; color: purple; font-size: 0.8rem; }
   .check { display: flex; align-items: center; gap: 10px; margin: 8px 0 12px; font-weight: 600; cursor: pointer; }
   .mode { display: flex; flex-wrap: wrap; gap: 4px 18px; margin: 0 0 8px; }
   .mode-opt { display: inline-flex; align-items: center; gap: 8px; margin: 0; font-weight: 400; cursor: pointer; }
-  input[type="radio"] { width: 18px; height: 18px; margin: 0; accent-color: var(--red); cursor: pointer; }
+  input[type="radio"] { width: 18px; height: 18px; margin: 0; accent-color: purple; cursor: pointer; }
   .field.suffix .symbol { left: auto; right: 14px; }
   .field.suffix input[type="text"] { padding-left: 12px; padding-right: 30px; }
-  input[type="checkbox"] { width: 20px; height: 20px; margin: 0; accent-color: var(--red); cursor: pointer; }
+  input[type="checkbox"] { width: 20px; height: 20px; margin: 0; accent-color: #FFF44F; cursor: pointer; }
   input[type="text"]:disabled { opacity: 0.5; cursor: not-allowed; }
   button[type="submit"] {
     width: 100%; padding: 12px; border: 1.5px solid #FFF44F; border-radius: 6px;
     background: black; color: #FFF44F; font-size: 1rem; font-weight: 700; cursor: pointer;
   }
-  button[type="submit"]:hover { background: #FFF44F; color: purple; }
+  button[type="submit"]:hover { background: #FFF44F; color: black; }
   .results { margin-top: 24px; padding: 16px 20px; background: var(--card); border-radius: 8px; }
   .results[hidden] { display: none; }
   .results h2 { margin: 0 0 12px; font-size: 1.05rem; }
@@ -68,18 +68,18 @@
   .fine-print { margin: 12px 0 0; color: var(--muted); font-size: 0.8rem; }
   .final td { font-size: 1.05rem; font-weight: 700; }
   .final td small { font-weight: 400; }
-  dialog { width: min(92vw, 420px); padding: 20px 22px; border: 1.5px solid var(--red); border-radius: 10px; background: var(--bg); color: var(--fg); }
+  dialog { width: min(92vw, 420px); padding: 20px 22px; border: 1.5px solid purple; border-radius: 10px; background: #FFF44F; color: black; }
   dialog::backdrop { background: rgba(0, 0, 0, 0.55); }
-  dialog h2 { margin: 0 0 8px; color: var(--red); font-size: 1.15rem; }
+  dialog h2 { margin: 0 0 8px; color: black; font-size: 1.15rem; }
   dialog p { margin: 0 0 18px; line-height: 1.5; }
   .dialog-actions { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 10px; }
-  .dialog-actions button { padding: 10px 16px; border: 1.5px solid var(--red); border-radius: 6px; font-size: 0.95rem; font-weight: 700; cursor: pointer; }
-  #confirmNo { background: transparent; color: var(--red); }
-  #confirmNo:hover { background: var(--red); color: #fff; }
-  #confirmYes { background: var(--red); color: #fff; }
-  #confirmYes:hover { background: transparent; color: var(--red); }
-  .export-btn { margin-top: 16px; padding: 10px 18px; border: 1.5px solid var(--red); border-radius: 6px; background: transparent; color: var(--red); font-size: 0.95rem; font-weight: 700; cursor: pointer; }
-  .export-btn:hover { background: var(--red); color: #fff; }
+  .dialog-actions button { padding: 10px 16px; border: 1.5px solid purple; border-radius: 6px; font-size: 0.95rem; font-weight: 700; cursor: pointer; }
+  #confirmNo { background: transparent; color: black; }
+  #confirmNo:hover { background: black; color: #FFF44F; }
+  #confirmYes { background: black; color: #FFF44F; }
+  #confirmYes:hover { background: transparent; color: black; }
+  .export-btn { margin-top: 16px; padding: 10px 18px; border: 1.5px solid #FFF44F; border-radius: 6px; background: black; color: #FFF44F; font-size: 0.95rem; font-weight: 700; cursor: pointer; }
+  .export-btn:hover { background: #FFF44F; color: black; }
   .export-hint { display: block; margin-top: 6px; color: var(--muted); font-size: 0.8rem; }
   .print-only { display: none; }
   @media print {
@@ -169,7 +169,7 @@
       <small class="export-hint">This opens your print window. Choose “Save as PDF” as the destination.</small>
     </section>
     <p class="disclaimer privacy"><strong>Privacy:</strong> The figures you enter are calculated in your browser and are not sent to, or stored by, this website. The page uses no cookies, analytics or tracking. The site is hosted on GitHub Pages, which, like most web hosts, logs visitors’ IP addresses for security purposes. See <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">GitHub’s privacy statement</a> for details.</p>
-    <p class="disclaimer"><strong>Disclaimer:</strong> This calculator gives an estimate for illustration only and is not tax, financial or legal advice. It uses the standard Personal Allowance and the Income Tax rates for England, Wales and Northern Ireland, and employee (Class 1, category A) National Insurance. Savings interest uses the Personal Savings Allowance for the selected tax year, and any interest above it is taxed at the basic or higher rate depending on which band your taxable income falls in; the starting rate for savings and interest that spans two bands are not included. Pension contributions are assumed to come out of your pay before Income Tax but not before National Insurance; relief at source and salary sacrifice arrangements are not included. It does not include Scottish rates, student loan repayments, benefits in kind, other income or any tax code adjustments. Your actual pay may differ. Please check the current rates on GOV.UK or speak to a qualified adviser.</p>
+    <p class="disclaimer"><strong>Disclaimer:</strong> This calculator gives an estimate for illustration only and is not tax, financial or legal advice. Your actual pay may differ. Please check the current rates on GOV.UK or speak to a qualified adviser.</p>
   </main>
 
 <dialog id="confirmDialog" aria-labelledby="confirmTitle">
