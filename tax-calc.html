@@ -16,10 +16,10 @@
   }
   .home-btn {
     position: fixed; top: 16px; left: 16px; z-index: 10; padding: 8px 14px;
-    border: 1.5px solid var(--red); border-radius: 6px; background: var(--bg); color: var(--red);
+    border: 1.5px solid #FFF44F; border-radius: 6px; background: black; color: #FFF44F;
     font: 600 0.9rem system-ui, -apple-system, "Segoe UI", sans-serif; text-decoration: none;
   }
-  .home-btn:hover { background: var(--red); color: #fff; }
+  .home-btn:hover { background: #FFF44F; color: purple; }
   .home-btn:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible { outline: 3px solid var(--red); outline-offset: 2px; }
   main { max-width: 600px; margin: 0 auto; }
   h1 { margin: 0 0 8px; color: var(--red); font-size: 1.9rem; text-align: center; }
@@ -92,14 +92,14 @@
   }
 </style>
 </head>
-<body>
+<body style="background-color: #F5F5DC">
   <a class="home-btn" href="index.html">Home</a>
 
   <main>
-    <h1 style="margin-top: 0; margin-bottom: 0; color: purple; background-color: yellow; font-weight: 700">
+    <h1 style="margin-top: 0; margin-bottom: 0; color: purple; background-color: #FFF44F; font-weight: 700">
       <center>Nineties Web</center>
     </h1>
-    <h2 style="margin-top: 0; margin-bottom: 40; text-align: center; color: yellow; background-color: black; font-weight: 700">UK Tax Calculator</h2>
+    <h2 style="margin-top: 0; margin-bottom: 40; text-align: center; color: #FFF44F; background-color: black; font-weight: 700">UK Tax Calculator</h2>
     <p class="note">Choose a tax year and enter your salary, interest earned and pension contributions for that tax year (6 April to 5 April)</p>
 
     <form id="taxForm" novalidate>
