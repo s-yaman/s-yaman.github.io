@@ -1,0 +1,49 @@
+		.style1 {
+		margin-top: 0;
+		margin-bottom: 0;
+		background-color: black;
+		color: #FFF44F;
+		font-weight: 600;
+		padding: 20px;
+		text-align: center;
+		}
+		.style2 {
+		margin-top: 0;
+		margin-bottom: 0;
+		background-color: #F5F5DC;
+		color: black;
+		font-weight: 600;
+		padding: 20px;
+		text-align: center;
+		}
+		.style3 {
+		margin-top: 0;
+		margin-bottom: 0;
+		background-color: #FFFACD;
+		color: black;
+		font-weight: 600;
+		padding: 20px;
+		text-align: center;
+		}
+		.style4 {
+		margin-top: 0;
+		margin-bottom: 0;
+		background-color: white;
+		color: red;
+		font-weight: 600;
+		padding: 20px;
+		text-align: center;
+		}
+		.bordered-text {
+            border: 2px solid black; /* Adjust the thickness, style, and color as needed */
+            padding: 10px; /* Optional: to add some space between the border and the text */
+            display: inline-block; /* Optional: to make the border appear around the text only 
+*/
+        }
+        ul {
+		list-style: none;
+		margin: 0;
+		padding: 0;
+		line-height: 1.6;
+		}
+		
