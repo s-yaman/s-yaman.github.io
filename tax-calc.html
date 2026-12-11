@@ -3,7 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="styles.css">
+
 <title>UK Tax Calculator</title>
+
 <style>
   :root { --bg: #ffffff; --fg: #1d1d1f; --muted: #5c5c66; --line: #c9c9cf; --red: purple; --card: #FFFACD; --highlight: #FFF44F; }
   @media (prefers-color-scheme: dark) {
@@ -93,13 +96,24 @@
 </style>
 </head>
 <body style="background-color: #F5F5DC">
-  <a class="home-btn" href="index.html">Home</a>
 
   <main>
-    <h1 style="margin-top: 0; margin-bottom: 0; color: purple; background-color: #FFF44F; font-weight: 700">
+    <h1 class="style0">
       <center>Nineties Web</center>
     </h1>
-    <h2 style="margin-top: 0; margin-bottom: 40; text-align: center; color: #FFF44F; background-color: black; font-weight: 700">UK Tax Calculator</h2>
+    
+    <section class="style1">
+		<h2>
+		UK Tax Calculator
+		</h2>
+	</section>
+	
+	<section class="style2">
+		<nav>
+			<a href="index.html">Home</a>
+		</nav>
+	</section>
+    
     <p class="note">Choose a tax year and enter your salary, interest earned and pension contributions for that tax year (6 April to 5 April)</p>
 
     <form id="taxForm" novalidate>
@@ -170,6 +184,13 @@
     </section>
     <p class="disclaimer privacy"><strong>Privacy:</strong> The figures you enter are calculated in your browser and are not sent to, or stored by, this website. The page uses no cookies, analytics or tracking. The site is hosted on GitHub Pages, which, like most web hosts, logs visitors’ IP addresses for security purposes. See <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">GitHub’s privacy statement</a> for details.</p>
     <p class="disclaimer"><strong>Disclaimer:</strong> This calculator gives an estimate for illustration only and is not tax, financial or legal advice. Your actual pay may differ. Please check the current rates on GOV.UK or speak to a qualified adviser.</p>
+    
+    <section class="style2">
+		<nav>
+			<a href="index.html">Back</a>
+		</nav>
+	</section>
+	
   </main>
 
 <dialog id="confirmDialog" aria-labelledby="confirmTitle">
