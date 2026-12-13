@@ -57,10 +57,11 @@
 		a:link, a:visited {
 		background-color: #FFF44F;
 		color: purple;
-		padding: 0px 0px;
+		padding: 1px 1px;
 		text-align: center;
 		text-decoration: none;
 		display: inline-block;
+		line-height: 0;
 		}
 
 		a:hover, a:active {
