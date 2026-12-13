@@ -10,11 +10,10 @@
 	
 	</head>
 	
-	<body>
+	<body class ="style1">
 	
 	<h1 class="style0">Nineties Web</h1>
 	
-	<section class="style1">
 		<p>
 		Welcome to my corner of the web!
 		</p>
@@ -26,18 +25,17 @@
 		
 		<img src="under-construction.gif" alt="Under construction gif">
 		
-	</section>
-	
-	<section class ="style3">
+		<br>
+		<br>
 		
 		<a href="index.html">
 			<img src="exit.gif">
 		</a>
 		
-		<h2>Games</h2>
+		<h2 style="color: #00FF00; font: bold;">Games</h2>
 		
 		<a href="https://c64online.com" target="_blank" rel="noopener">
-		<canvas id="gamesCanvas" width="150" height="200" style="border:6px solid purple;">
+		<canvas id="gamesCanvas" width="150" height="200" style="border:6px solid #00FF00;">
 		Sorry, your browser does not support canvas.
 		</canvas>
 		</a>
@@ -46,7 +44,7 @@
 		const gamescanvas = document.getElementById("gamesCanvas");
 		const gamesctx = gamescanvas.getContext("2d");
 
-		gamesctx.font = "bold 25px Serif";
+		gamesctx.font = "bold 24px Serif";
 		gamesctx.fillStyle = "purple";
 		gamesctx.textAlign = "center";
 		gamesctx.fillText("C64Online",75,50);
@@ -57,18 +55,39 @@
 		gamesctx.fillText("classics",75,140);
 		</script>
 		
-		<h2>
+		<h2 style="color: orange; font: bold;">
         Productivity and Finance Tools
         </h2>
-        <ul>
-			<li>
-			<a href="tax-calc.html">UK Tax Calculator</a>
-			<p>Check your Income Tax and National Insurance, and estimate your take-home pay.</p>
-			<p style="color: darkorange">This was developed using AI but I’m gradually rewriting all the code from scratch.</p>
-			</li>
-		</ul>
+        
+        <h3 style="color: orange; font: bold;">
+        This is a collection of my productivity and finance tools
+        </h3>
+			
+		<p style="color: orange";>The tax calculator was developed using AI but I’m gradually rewriting all the code from scratch.</p>
 		
-		<h2>
+		<a href="tax-calc.html">
+		<canvas id="taxcalcCanvas" width="150" height="200" style="border:6px solid orange;">
+		Sorry, your browser does not support canvas.
+		</canvas>
+		</a>
+
+		<script>
+		const taxcalccanvas = document.getElementById("taxcalcCanvas");
+		const taxcalcctx = taxcalccanvas.getContext("2d");
+
+		taxcalcctx.font = "bold 22px Serif";
+		taxcalcctx.fillStyle = "purple";
+		taxcalcctx.textAlign = "center";
+		taxcalcctx.fillText("Tax Calculator",75,50);
+		taxcalcctx.font = "16px Serif";
+		taxcalcctx.fillText("Check your",75,80);
+		taxcalcctx.fillText("Income Tax and",75,100);
+		taxcalcctx.fillText("National Insurance,",75,120);
+		taxcalcctx.fillText("and estimate your",75,140);
+		taxcalcctx.fillText("take-home pay.",75,160);
+		</script>
+		
+		<h2 style="color: #00BFFF; font: bold;">
 		Reading and Listening
 		</h2>
 		
@@ -82,7 +101,7 @@
 		const bookscanvas = document.getElementById("booksCanvas");
 		const booksctx = bookscanvas.getContext("2d");
 
-		booksctx.font = "bold 25px Serif";
+		booksctx.font = "bold 24px Serif";
 		booksctx.fillStyle = "purple";
 		booksctx.textAlign = "center";
 		booksctx.fillText("Books",75,50);
@@ -101,7 +120,7 @@
 		const podcastcanvas = document.getElementById("podcastCanvas");
 		const podcastctx = podcastcanvas.getContext("2d");
 
-		podcastctx.font = "bold 25px Serif";
+		podcastctx.font = "bold 24px Serif";
 		podcastctx.fillStyle = "purple";
 		podcastctx.textAlign = "center";
 		podcastctx.fillText("Podcasts",75,50);
@@ -112,32 +131,32 @@
 		podcastctx.fillText("in 2026",75,140);
 		</script>
         
-		<h2>
+		<h2 style="color: red; font: bold;">
         Knowledge base
         </h2>
 		
 		<a href="turkiye.html">
-		<canvas id="kbturkiyeCanvas" width="150" height="20" style="border:4px solid red;">
+		<canvas id="turkiyeCanvas" width="150" height="20" style="border:4px solid red;">
 		Sorry, your browser does not support canvas.
 		</canvas>	
 		</a>
 		
 		<script>
-		const kbturkiyecanvas = document.getElementById("kbturkiyeCanvas");
-		const kbturkiyectx = kbturkiyecanvas.getContext("2d");
+		const turkiyecanvas = document.getElementById("turkiyeCanvas");
+		const turkiyectx = turkiyecanvas.getContext("2d");
 
-		kbturkiyectx.font = "bold 16px Serif";
-		kbturkiyectx.fillStyle = "red";
-		kbturkiyectx.textAlign = "center";
-		kbturkiyectx.fillText("Turkiye",75,15);
+		turkiyectx.font = "bold 16px Serif";
+		turkiyectx.fillStyle = "red";
+		turkiyectx.textAlign = "center";
+		turkiyectx.fillText("Turkiye",75,15);
 		</script>
         
-		<h2>
+		<h2 style="color: #FF00FF; font: bold;">
 		Interesting websites
 		</h2>
 		
 		<a href="https://solar.lowtechmagazine.com" target="_blank" rel="noopener">
-		<canvas id="iwltmCanvas" width="150" height="20" style="border:4px solid #00FF00;">
+		<canvas id="iwltmCanvas" width="150" height="20" style="border:4px solid #FF00FF;">
 		Sorry, your browser does not support canvas.
 		</canvas>
 		</a>
@@ -153,7 +172,7 @@
 		</script>
 		
 		<a href="https://onio.club" target="_blank" rel="noopener">
-		<canvas id="iwocCanvas" width="150" height="20" style="border:4px solid #00FF00;">
+		<canvas id="iwocCanvas" width="150" height="20" style="border:4px solid #FF00FF;">
 		Sorry, your browser does not support canvas.
 		</canvas>
 		</a>
@@ -169,7 +188,7 @@
 		</script>
 		
 		<a href="https://gifcities.org" target="_blank" rel="noopener">
-		<canvas id="iwgcCanvas" width="150" height="20" style="border:4px solid #00FF00;">
+		<canvas id="iwgcCanvas" width="150" height="20" style="border:4px solid #FF00FF;">
 		Sorry, your browser does not support canvas.
 		</canvas>
 		</a>
@@ -204,7 +223,6 @@
 			<a href="https://www.w3schools.com/html/default.asp" target="_blank" rel="noopener">w3schools HTML tutorial</a>
 			</li>
 		</ul>
-	</section>
 	
 	</body>
 </html>
