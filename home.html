@@ -34,6 +34,12 @@
 		
 		<h2 style="color: #00FF00; font: bold;">Games</h2>
 		
+		<h3 style="color: #00FF00; font: bold;">
+        This will be a collection of my retro games
+        </h3>
+			
+		<p style="color: #00FF00";>Until I develop some games, here is a link to a browser based Commodore 64 emulator.</p>
+		
 		<a href="https://c64online.com" target="_blank" rel="noopener">
 		<canvas id="gamesCanvas" width="150" height="200" style="border:6px solid #00FF00;">
 		Sorry, your browser does not support canvas.
@@ -203,26 +209,23 @@
 		iwgcctx.fillText("GifCities",75,15);
 		</script>
 		
-		<h2>
-		Useful resources for building a website
-		</h2> 
-		<ul>
-			<li>
-			<a href="https://neocities.org" target="_blank" rel="noopener">Neocities</a>
-			</li>
-			<br>
-			<li>
-			<a href="https://nekoweb.org" target="_blank" rel="noopener">Nekoweb</a>
-			</li>
-			<br>
-			<li>
-			<a href="https://htmlforpeople.com" target="_blank" rel="noopener">HTML for people</a>
-			</li>
-			<br>
-			<li>
-			<a href="https://www.w3schools.com/html/default.asp" target="_blank" rel="noopener">w3schools HTML tutorial</a>
-			</li>
-		</ul>
+		<br>
+		
+		<a href="web-resource.html">
+		<canvas id="webresourceCanvas" width="300" height="20" style="border:4px solid #FF00FF;">
+		Sorry, your browser does not support canvas.
+		</canvas>	
+		</a>
+		
+		<script>
+		const webresourcecanvas = document.getElementById("webresourceCanvas");
+		const webresourcectx = webresourcecanvas.getContext("2d");
+
+		webresourcectx.font = "bold 16px 'Times New Roman'";
+		webresourcectx.fillStyle = "purple";
+		webresourcectx.textAlign = "center";
+		webresourcectx.fillText("Useful resources for building a website",150,15);
+		</script>
 	
 	</body>
 </html>
