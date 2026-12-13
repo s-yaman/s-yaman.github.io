@@ -28,6 +28,10 @@
 	
 	<section class ="style3">
 		
+		<a href="index.html">
+			<img src="exit.gif">
+		</a>
+		
 		<h2>
         Finance Tools
         </h2>
@@ -50,7 +54,7 @@
 		<h2>Games</h2>
 		
 		<a href="https://c64online.com">
-		<canvas id="gamesCanvas" width="150" height="200" style="border:1px solid #000000;">
+		<canvas id="gamesCanvas" width="150" height="200" style="border:6px solid purple;">
 		Sorry, your browser does not support canvas.
 		</canvas>
 		</a>
@@ -75,7 +79,7 @@
 		</h2>
 		
 		<a href="books.html">
-		<canvas id="booksCanvas" width="150" height="200" style="border:1px solid #000000;">
+		<canvas id="booksCanvas" width="150" height="200" style="border:6px solid #00BFFF;">
 		Sorry, your browser does not support canvas.
 		</canvas>
 		</a>
@@ -94,7 +98,7 @@
 		</script>
 		
 		<a href="podcasts.html">
-		<canvas id="podcastCanvas" width="150" height="200" style="border:1px solid #000000;">
+		<canvas id="podcastCanvas" width="150" height="200" style="border:6px solid #00BFFF;">
 		Sorry, your browser does not support canvas.
 		</canvas>
 		</a>
@@ -117,19 +121,54 @@
 		<h2>
 		Interesting websites
 		</h2>
-		<ul>
-			<li>
-			<a href="https://solar.lowtechmagazine.com" target="_blank" rel="noopener">Low Tech Magazine</a>
-			</li>
-			<br>
-			<li>
-			<a href="https://onio.club" target="_blank" rel="noopener">onio.club</a>
-			</li>
-			<br>
-			<li>
-			<a href="https://gifcities.org" target="_blank" rel="noopener">GifCities</a>
-			</li>
-		</ul>
+		
+		<a href="https://solar.lowtechmagazine.com" target="_blank" rel="noopener">
+		<canvas id="iwltmCanvas" width="150" height="20" style="border:4px solid #00FF00;">
+		Sorry, your browser does not support canvas.
+		</canvas>
+		</a>
+		
+		<script>
+		const iwltmcanvas = document.getElementById("iwltmCanvas");
+		const iwltmctx = iwltmcanvas.getContext("2d");
+
+		iwltmctx.font = "bold 16px Serif";
+		iwltmctx.fillStyle = "purple";
+		iwltmctx.textAlign = "center";
+		iwltmctx.fillText("Low Tech Magazine",75,15);
+		</script>
+		
+		<a href="https://onio.club" target="_blank" rel="noopener">
+		<canvas id="iwocCanvas" width="150" height="20" style="border:4px solid #00FF00;">
+		Sorry, your browser does not support canvas.
+		</canvas>
+		</a>
+		
+		<script>
+		const iwoccanvas = document.getElementById("iwocCanvas");
+		const iwocctx = iwoccanvas.getContext("2d");
+
+		iwocctx.font = "bold 16px Serif";
+		iwocctx.fillStyle = "purple";
+		iwocctx.textAlign = "center";
+		iwocctx.fillText("onio.club",75,15);
+		</script>
+		
+		<a href="https://gifcities.org" target="_blank" rel="noopener">
+		<canvas id="iwgcCanvas" width="150" height="20" style="border:4px solid #00FF00;">
+		Sorry, your browser does not support canvas.
+		</canvas>
+		</a>
+		
+		<script>
+		const iwgccanvas = document.getElementById("iwgcCanvas");
+		const iwgcctx = iwgccanvas.getContext("2d");
+
+		iwgcctx.font = "bold 16px Serif";
+		iwgcctx.fillStyle = "purple";
+		iwgcctx.textAlign = "center";
+		iwgcctx.fillText("GifCities",75,15);
+		</script>
 		
 		<h2>
 		Useful resources for building a website
