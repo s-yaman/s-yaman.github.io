@@ -21,16 +21,17 @@
 		<p>
         This site is a growing collection of my personal projects — from retro games and productivity apps to finance tools — built as I learn HTML, CSS, and JavaScript.
 		</p>
+		
+		<img src="under-construction.gif" alt="Under construction gif">
+		
 	</section>
 	
 	<section class ="style3">
 		
-		<img src="under-construction.gif" alt="Under construction gif">
-		
 		<h2>
         Finance Tools
         </h2>
-        <ul class="bordered-text">
+        <ul>
 			<li>
 			<a href="tax-calc.html">UK Tax Calculator</a>
 			<p>Check your Income Tax and National Insurance, and estimate your take-home pay.</p>
@@ -40,58 +41,91 @@
 		<h2>
         Knowledge base
         </h2>
-		<ul class="bordered-text">
+		<ul>
 			<li>
 			<a href="turkiye.html">Turkiye</a>
 			</li>
 		</ul>
-	</section>
-	
-	<section class="style2">
-		<h2>
-        Games
-        </h2>
-        <ul class="bordered-text">
-			<li>
-			<a href="https://c64online.com" target="_blank" rel="noopener">C64Online</a>
-			<p>A browser-based emulator for Commodore 64 classics, including Falcon Patrol, which was one of my favorite games from that era.</p>
-			</li>
-		</ul>
 		
-		<br>
-		<br>
+		<h2>Games</h2>
 		
-		<a href="podcasts.html">
-		<section class="bordered-text">
+		<a href="https://c64online.com">
+		<canvas id="gamesCanvas" width="150" height="200" style="border:1px solid #000000;">
+		Sorry, your browser does not support canvas.
+		</canvas>
+		</a>
+		
+		<script>
+		const gamescanvas = document.getElementById("gamesCanvas");
+		const gamesctx = gamescanvas.getContext("2d");
+
+		gamesctx.font = "bold 25px Serif";
+		gamesctx.fillStyle = "purple";
+		gamesctx.textAlign = "center";
+		gamesctx.fillText("C64Online",75,50);
+		gamesctx.font = "16px Serif";
+		gamesctx.fillText("A browser-based",75,80);
+		gamesctx.fillText("emulator for",75,100);
+		gamesctx.fillText("Commodore 64",75,120);
+		gamesctx.fillText("classics",75,140);
+		</script>
+
 		<h2>
-		Podcasts
+		Reading and Listening
 		</h2>
-		<p>Some of my favorite podcasts that I've listened to in 2026</p>
-		</section>
-		<a/>
-	
-		<br>
-		<br>
 		
 		<a href="books.html">
-		<section class="bordered-text">
-		<h2>
-        Books
-        </h2>
-        <p>Books I've read in 2026</p>
-        </section>
-        </a>
+		<canvas id="booksCanvas" width="150" height="200" style="border:1px solid #000000;">
+		Sorry, your browser does not support canvas.
+		</canvas>
+		</a>
+
+		<script>
+		const bookscanvas = document.getElementById("booksCanvas");
+		const booksctx = bookscanvas.getContext("2d");
+
+		booksctx.font = "bold 25px Serif";
+		booksctx.fillStyle = "purple";
+		booksctx.textAlign = "center";
+		booksctx.fillText("Books",75,50);
+		booksctx.font = "18px Serif";
+		booksctx.fillText("Books I've read",75,80);
+		booksctx.fillText("in 2026",75,100);
+		</script>
+		
+		<a href="podcasts.html">
+		<canvas id="podcastCanvas" width="150" height="200" style="border:1px solid #000000;">
+		Sorry, your browser does not support canvas.
+		</canvas>
+		</a>
+		
+		<script>
+		const podcastcanvas = document.getElementById("podcastCanvas");
+		const podcastctx = podcastcanvas.getContext("2d");
+
+		podcastctx.font = "bold 25px Serif";
+		podcastctx.fillStyle = "purple";
+		podcastctx.textAlign = "center";
+		podcastctx.fillText("Podcasts",75,50);
+		podcastctx.font = "18px Serif";
+		podcastctx.fillText("Some of my",75,80);
+		podcastctx.fillText("favorite podcasts",75,100);
+		podcastctx.fillText("that I've listened to",75,120);
+		podcastctx.fillText("in 2026",75,140);
+		</script>
         
 		<h2>
 		Interesting websites
 		</h2>
-		<ul class="bordered-text">
+		<ul>
 			<li>
 			<a href="https://solar.lowtechmagazine.com" target="_blank" rel="noopener">Low Tech Magazine</a>
 			</li>
+			<br>
 			<li>
 			<a href="https://onio.club" target="_blank" rel="noopener">onio.club</a>
 			</li>
+			<br>
 			<li>
 			<a href="https://gifcities.org" target="_blank" rel="noopener">GifCities</a>
 			</li>
@@ -100,16 +134,19 @@
 		<h2>
 		Useful resources for building a website
 		</h2> 
-		<ul class="bordered-text">
+		<ul>
 			<li>
 			<a href="https://neocities.org" target="_blank" rel="noopener">Neocities</a>
 			</li>
+			<br>
 			<li>
 			<a href="https://nekoweb.org" target="_blank" rel="noopener">Nekoweb</a>
 			</li>
+			<br>
 			<li>
 			<a href="https://htmlforpeople.com" target="_blank" rel="noopener">HTML for people</a>
 			</li>
+			<br>
 			<li>
 			<a href="https://easyhtmlcss.com" target="_blank" rel="noopener">Easy HTML/CSS tutorial</a>
 			</li>

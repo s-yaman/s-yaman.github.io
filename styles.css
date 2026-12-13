@@ -23,7 +23,7 @@
 		color: black;
 		font-weight: 600;
 		padding: 20px;
-		text-align: center;
+		text-align: left;
 		}
 		.style3 {
 		margin-top: 0;
@@ -32,7 +32,7 @@
 		color: black;
 		font-weight: 600;
 		padding: 20px;
-		text-align: center;
+		text-align: left;
 		}
 		.style4 {
 		margin-top: 0;
@@ -45,7 +45,7 @@
 		}
 		.bordered-text {
             border: 2px solid black;
-            padding: 10px;
+            padding: 0px;
             display: inline-block;
         }
         ul {
@@ -54,4 +54,15 @@
 		padding: 0;
 		line-height: 1.6;
 		}
-		
+		a:link, a:visited {
+		background-color: #FFF44F;
+		color: purple;
+		padding: 0px 0px;
+		text-align: center;
+		text-decoration: none;
+		display: inline-block;
+		}
+
+		a:hover, a:active {
+		background-color: #00FF00;
+		}
