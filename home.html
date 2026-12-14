@@ -14,13 +14,16 @@
 	
 	<h1 class="style0">Nineties Web</h1>
 	
-		<p style="font-size: 18px;">
+		<h2 style="font: bold">
 		Welcome to my corner of the web!
 		</p>
-		<p style="font-size: 18px;">
+		<p style="font-size: 18px; font: bold">
         This site is a growing collection of my personal projects
 		<br> ** from retro games to productivity apps and finance tools **
 		<br> built as I learn HTML, CSS, and JavaScript.
+		<br>
+		<br> The colour pallete used by this website, excluding pictues and gifs, are the 16 colours of my first computer.
+		<br> ** Commodore 64 **
 		</p>
 		
 		<img src="under-construction.gif" alt="Under construction gif">
@@ -32,16 +35,16 @@
 			<img src="exit.gif">
 		</a>
 		
-		<h2 style="color: #00FF00; font: bold;">Games</h2>
+		<h2 style="color: #00CC55; font: bold;">Games</h2>
 			
-		<p style="font-size:16px; color: #00FF00; font: bold">
+		<p style="font-size:16px; color: #00CC55; font: bold">
 			This section will contain a collection of my retro games.
 			<br>
 			Until I develop some games, here's a link to a browser based Commodore 64 emulator.
 		</p>
 		
 		<a href="https://c64online.com" target="_blank" rel="noopener">
-		<canvas id="gamesCanvas" width="150" height="200" style="border:6px solid #00FF00;">
+		<canvas id="gamesCanvas" width="150" height="200" style="border:6px solid #00CC55;">
 		Sorry, your browser does not support canvas.
 		</canvas>
 		</a>
@@ -51,7 +54,7 @@
 		const gamesctx = gamescanvas.getContext("2d");
 
 		gamesctx.font = "bold 24px 'Times New Roman'";
-		gamesctx.fillStyle = "purple";
+		gamesctx.fillStyle = "#880000";
 		gamesctx.textAlign = "center";
 		gamesctx.fillText("C64Online",75,50);
 		gamesctx.font = "16px 'Times New Roman'";
@@ -61,18 +64,18 @@
 		gamesctx.fillText("classics",75,140);
 		</script>
 		
-		<h2 style="color: orange; font: bold;">
+		<h2 style="color: #DD8855; font: bold;">
         Productivity and Finance Tools
         </h2>
 			
-		<p style="font-size:16px; color: orange; font: bold";>
+		<p style="font-size:16px; color: #DD8855; font: bold";>
 			This is a collection of my productivity and finance tools	
 			<br>
 			The tax calculator was developed using AI but I’m gradually rewriting all the code from scratch.
 		</p>
 		
 		<a href="tax-calc.html">
-		<canvas id="taxcalcCanvas" width="150" height="200" style="border:6px solid orange;">
+		<canvas id="taxcalcCanvas" width="150" height="200" style="border:6px solid #DD8855;">
 		Sorry, your browser does not support canvas.
 		</canvas>
 		</a>
@@ -82,7 +85,7 @@
 		const taxcalcctx = taxcalccanvas.getContext("2d");
 
 		taxcalcctx.font = "bold 22px 'Times New Roman'";
-		taxcalcctx.fillStyle = "purple";
+		taxcalcctx.fillStyle = "#880000";
 		taxcalcctx.textAlign = "center";
 		taxcalcctx.fillText("Tax Calculator",75,50);
 		taxcalcctx.font = "16px 'Times New Roman'";
@@ -93,12 +96,12 @@
 		taxcalcctx.fillText("take-home pay.",75,160);
 		</script>
 		
-		<h2 style="color: #00BFFF; font: bold;">
+		<h2 style="color: #0088FF; font: bold;">
 		Reading and Listening
 		</h2>
 		
 		<a href="books.html">
-		<canvas id="booksCanvas" width="150" height="200" style="border:6px solid #00BFFF;">
+		<canvas id="booksCanvas" width="150" height="200" style="border:6px solid #0088FF;">
 		Sorry, your browser does not support canvas.
 		</canvas>
 		</a>
@@ -108,7 +111,7 @@
 		const booksctx = bookscanvas.getContext("2d");
 
 		booksctx.font = "bold 24px 'Times New Roman'";
-		booksctx.fillStyle = "purple";
+		booksctx.fillStyle = "#880000";
 		booksctx.textAlign = "center";
 		booksctx.fillText("Books",75,50);
 		booksctx.font = "18px 'Times New Roman'";
@@ -117,7 +120,7 @@
 		</script>
 		
 		<a href="podcasts.html">
-		<canvas id="podcastCanvas" width="150" height="200" style="border:6px solid #00BFFF;">
+		<canvas id="podcastCanvas" width="150" height="200" style="border:6px solid #0088FF;">
 		Sorry, your browser does not support canvas.
 		</canvas>
 		</a>
@@ -127,7 +130,7 @@
 		const podcastctx = podcastcanvas.getContext("2d");
 
 		podcastctx.font = "bold 24px 'Times New Roman'";
-		podcastctx.fillStyle = "purple";
+		podcastctx.fillStyle = "#880000";
 		podcastctx.textAlign = "center";
 		podcastctx.fillText("Podcasts",75,50);
 		podcastctx.font = "18px 'Times New Roman'";
@@ -137,12 +140,12 @@
 		podcastctx.fillText("in 2026",75,140);
 		</script>
         
-		<h2 style="color: red; font: bold;">
+		<h2 style="color: #FF7777; font: bold;">
         Knowledge base
         </h2>
 		
 		<a href="turkiye.html">
-		<canvas id="turkiyeCanvas" width="150" height="20" style="border:4px solid red;">
+		<canvas id="turkiyeCanvas" width="150" height="20" style="border:4px solid #FF7777;">
 		Sorry, your browser does not support canvas.
 		</canvas>	
 		</a>
@@ -152,17 +155,17 @@
 		const turkiyectx = turkiyecanvas.getContext("2d");
 
 		turkiyectx.font = "bold 16px 'Times New Roman'";
-		turkiyectx.fillStyle = "red";
+		turkiyectx.fillStyle = "#880000";
 		turkiyectx.textAlign = "center";
 		turkiyectx.fillText("Turkiye",75,15);
 		</script>
         
-		<h2 style="color: #FF00FF; font: bold;">
+		<h2 style="color: #AAFFEE; font: bold;">
 		Interesting websites
 		</h2>
 		
 		<a href="https://solar.lowtechmagazine.com" target="_blank" rel="noopener">
-		<canvas id="iwltmCanvas" width="150" height="20" style="border:4px solid #FF00FF;">
+		<canvas id="iwltmCanvas" width="150" height="20" style="border:4px solid #AAFFEE;">
 		Sorry, your browser does not support canvas.
 		</canvas>
 		</a>
@@ -172,13 +175,13 @@
 		const iwltmctx = iwltmcanvas.getContext("2d");
 
 		iwltmctx.font = "bold 16px 'Times New Roman'";
-		iwltmctx.fillStyle = "purple";
+		iwltmctx.fillStyle = "#880000";
 		iwltmctx.textAlign = "center";
 		iwltmctx.fillText("Low Tech Magazine",75,15);
 		</script>
 		
 		<a href="https://onio.club" target="_blank" rel="noopener">
-		<canvas id="iwocCanvas" width="150" height="20" style="border:4px solid #FF00FF;">
+		<canvas id="iwocCanvas" width="150" height="20" style="border:4px solid #AAFFEE;">
 		Sorry, your browser does not support canvas.
 		</canvas>
 		</a>
@@ -188,13 +191,13 @@
 		const iwocctx = iwoccanvas.getContext("2d");
 
 		iwocctx.font = "bold 16px 'Times New Roman'";
-		iwocctx.fillStyle = "purple";
+		iwocctx.fillStyle = "#880000";
 		iwocctx.textAlign = "center";
 		iwocctx.fillText("onio.club",75,15);
 		</script>
 		
 		<a href="https://gifcities.org" target="_blank" rel="noopener">
-		<canvas id="iwgcCanvas" width="150" height="20" style="border:4px solid #FF00FF;">
+		<canvas id="iwgcCanvas" width="150" height="20" style="border:4px solid #AAFFEE;">
 		Sorry, your browser does not support canvas.
 		</canvas>
 		</a>
@@ -204,7 +207,7 @@
 		const iwgcctx = iwgccanvas.getContext("2d");
 
 		iwgcctx.font = "bold 16px 'Times New Roman'";
-		iwgcctx.fillStyle = "purple";
+		iwgcctx.fillStyle = "#880000";
 		iwgcctx.textAlign = "center";
 		iwgcctx.fillText("GifCities",75,15);
 		</script>
@@ -212,7 +215,7 @@
 		<br>
 		
 		<a href="web-resource.html">
-		<canvas id="webresourceCanvas" width="300" height="20" style="border:4px solid #FF00FF;">
+		<canvas id="webresourceCanvas" width="300" height="20" style="border:4px solid #AAFFEE;">
 		Sorry, your browser does not support canvas.
 		</canvas>	
 		</a>
@@ -222,7 +225,7 @@
 		const webresourcectx = webresourcecanvas.getContext("2d");
 
 		webresourcectx.font = "bold 16px 'Times New Roman'";
-		webresourcectx.fillStyle = "purple";
+		webresourcectx.fillStyle = "#880000";
 		webresourcectx.textAlign = "center";
 		webresourcectx.fillText("Useful resources for building a website",150,15);
 		</script>
