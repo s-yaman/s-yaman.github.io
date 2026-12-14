@@ -59,17 +59,29 @@
 		padding: 0;
 		line-height: 1.6;
 		}
-		a:link, a:visited {
+		.canvaslink {
 		background-color: #EEEE77;
 		color: #CC44CC;
-		padding: 1px 1px;
+		padding: 0px 0px;
 		text-align: center;
 		text-decoration: none;
 		display: inline-block;
 		line-height: 0;
 		}
-		a:hover, a:active {
+		.canvaslink:hover, .linkbtn:active {
 		background-color: #AAFF66;
+		}
+		.txtlink {
+		background-color: #AAFFEE;
+		color: #664400;
+		padding: 1px 6px;
+		text-align: center;
+		text-decoration: none;
+		display: inline-block;
+		line-height: 1.6;
+		}
+		.txtlink:hover, .txtlink:active {
+		background-color: #0088FF;
 		}
 		.style6 {
 		margin-top: 0;
