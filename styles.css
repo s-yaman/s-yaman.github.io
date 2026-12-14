@@ -3,6 +3,7 @@
 		margin-bottom: 0;
 		background-color: #FFF44F;
 		color: #800080;
+		font-family: "Times New Roman", Times, serif;
 		font-weight: 700;
 		padding: 10px;
 		text-align: center;
@@ -12,6 +13,7 @@
 		margin-bottom: 0;
 		background-color: black;
 		color: #FFF44F;
+		font-family: "Times New Roman", Times, serif;
 		font-weight: 600;
 		padding: 20px;
 		text-align: center;
@@ -21,6 +23,7 @@
 		margin-bottom: 0;
 		background-color: #F5F5DC;
 		color: black;
+		font-family: "Times New Roman", Times, serif;
 		font-weight: 600;
 		padding: 20px;
 		text-align: center;
@@ -30,6 +33,7 @@
 		margin-bottom: 0;
 		background-color: #FFFACD;
 		color: black;
+		font-family: "Times New Roman", Times, serif;
 		font-weight: 600;
 		padding: 20px;
 		text-align: center;
@@ -39,6 +43,7 @@
 		margin-bottom: 0;
 		background-color: #F5F5DC;
 		color: red;
+		font-family: "Times New Roman", Times, serif;
 		font-weight: 600;
 		padding: 20px;
 		text-align: center;
@@ -48,7 +53,7 @@
             padding: 0px;
             display: inline-block;
         }
-        ul {
+         ul {
 		list-style: none;
 		margin: 0;
 		padding: 0;
@@ -63,7 +68,16 @@
 		display: inline-block;
 		line-height: 0;
 		}
-
 		a:hover, a:active {
 		background-color: #00FF00;
+		}
+		.style6 {
+		margin-top: 0;
+		margin-bottom: 0;
+		background-color: black;
+		color: #00BFFF;
+		font-family: "Times New Roman", Times, serif;
+		font-weight: 600;
+		padding: 20px;
+		text-align: center;
 		}
