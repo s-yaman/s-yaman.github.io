@@ -68,7 +68,19 @@
 		display: inline-block;
 		line-height: 0;
 		}
-		.canvaslink:hover, .linkbtn:active {
+		.canvaslink:hover, .canvaslink:active {
+		background-color: #AAFF66;
+		}
+		.giflink {
+		background-color: #EEEE77;
+		color: #CC44CC;
+		padding: 2px 2px;
+		text-align: center;
+		text-decoration: none;
+		display: inline-block;
+		line-height: 0;
+		}
+		.giflink:hover, .giflink:active {
 		background-color: #AAFF66;
 		}
 		.txtlink {
