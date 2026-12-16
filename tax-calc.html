@@ -19,7 +19,7 @@
 		</h2>
 	
 		<nav>
-			<a href="home.html" class="linkbtn">
+			<a href="home.html" class="giflink">
 			<img src="home.gif" alt="Home gif">
 			</a>
 		</nav>
@@ -30,11 +30,112 @@
 		<br>
 		<br>
 		
+	<form id="taxForm">
+		<label for="taxyear">Choose the Tax Year:</label>
+		<select id="taxyear" name="taxyear">
+			<option value="2026/27">2026/27</option>
+			<option value="2025/26">2025/26</option>
+			<option value="2024/25">2024/25</option>
+			<option value="2023/24">2023/24</option>
+		</select>
+		<br>
+		
+		<label for="country">Choose your country:</label>
+		<select id="country" name="country">
+			<option value="England">England</option>
+			<option value="Scotland">Scotland</option>
+			<option value="Ireland">Ireland</option>
+			<option value="Wales">Wales</option>
+		</select>
+		<br>
+		
+		<input type="submit">
+	</form>
+
+<p>You selected: <span id="output"></span></p>
+
+<script>
+	
+	const select = document.getElementById('taxyear');
+	const outtaxyear = document.getElementById('output');
+	const form = document.getElementById('taxForm');
+	
+	const select = document.getElementById('country');
+	const outcountry = document.getElementById('output');
+	const form = document.getElementById('taxForm');
+
+
+
+	// and again on submit, without reloading
+	form.addEventListener('submit', (e) => {
+		e.preventDefault();                 // <-- stops the reload
+		outtaxyear.textContent = taxyear.value;  // show just the value
+		outcountry.textContent = country.value;  // show just the value
+	});
+
+
+
+
+
+</script>
+
+	
+	<br>
+		
 		<nav>
-			<a href="home.html" class="linkbtn">
+			<a href="home.html" class="giflink">
 			<img src="back.gif" alt="Back gif">
 			</a>
 		</nav>
 		
 	</body>
 </html>
+
+
+
+
+
+<form id="taxForm">
+	<label for="taxyear">Choose the Tax Year:</label>
+	<select id="taxyear" name="taxyear">
+		<option value="2026/27">2026/27</option>
+		<option value="2025/26">2025/26</option>
+		<option value="2024/25">2024/25</option>
+		<option value="2023/24">2023/24</option>
+	</select>
+	<br>
+
+	<label for="country">Choose your country:</label>
+	<select id="country" name="country">
+		<option value="England">England</option>
+		<option value="Scotland">Scotland</option>
+		<option value="Ireland">Ireland</option>
+		<option value="Wales">Wales</option>
+	</select>
+	<br>
+
+	<input type="submit">
+</form>
+
+<p>
+	You selected:
+	<span id="outYear"></span>
+	and
+	<span id="outCountry"></span>
+</p>
+
+<script>
+	const form       = document.getElementById('taxForm');
+	const taxYear    = document.getElementById('taxyear');
+	const country    = document.getElementById('country');
+	const outYear    = document.getElementById('outYear');
+	const outCountry = document.getElementById('outCountry');
+
+	form.addEventListener('submit', (e) => {
+		e.preventDefault();
+		outYear.textContent    = taxYear.value;    // e.g. "2025/26"
+		outCountry.textContent = country.value;    // e.g. "Scotland"
+	});
+</script>
+
+
