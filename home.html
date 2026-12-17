@@ -159,10 +159,24 @@
 		turkiyectx.fillText("Turkiye",75,15);
 		</script>
         
-		<h2 style="color: #AAFFEE; font: bold;">
-		Interesting websites
-		</h2>
+        <br>
+        <br>
+        
+        <a href="https://solar.lowtechmagazine.com" class="canvaslink">
+		<canvas id="ltmCanvas" width="150" height="20" style="border:4px solid #FF7777;">
+		Sorry, your browser does not support canvas.
+		</canvas>	
+		</a>
 		
-		<a href="https://solar.lowtechmagazine.com" class="txtlink" target="_blank" rel="noopener"> Low Tech Magazine </a>
+		<script>
+		const ltmcanvas = document.getElementById("ltmCanvas");
+		const ltmctx = ltmcanvas.getContext("2d");
+
+		ltmctx.font = "bold 16px 'Times New Roman'";
+		ltmctx.fillStyle = "#880000";
+		ltmctx.textAlign = "center";
+		ltmctx.fillText("Low Tech Magazine",75,15);
+		</script>
+        
 	</body>
 </html>
