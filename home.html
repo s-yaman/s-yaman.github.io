@@ -31,21 +31,79 @@
 		<br>
 		<br> These are the <a href="web-resource.html" class="txtlink">resources </a> that I'm using to build and host this website.
 		<br>
-		<br> The colour palette used by this website are the 16 colours that were available on the 
-		<br> ** Commodore 64 **
-		<br>Information related to the Commodore 64, including the colour palette, can be found at <a href="https://www.c64-wiki.com/wiki/Color" class="txtlink" target="_blank" rel="noopener"> C64 Wiki </a>
+		<br> The colours used by this website are from the Commodore 64 colour pallette which can be found at <a href="https://pixelsynth.art/palettes/commodore-64" class="txtlink" target="_blank" rel="noopener"> PixelSynth </a>
+		<br> Information related to the Commodore 64 can be found at <a href="https://www.c64-wiki.com" class="txtlink" target="_blank" rel="noopener"> C64 Wiki </a> or <a href="https://www.commodore-64.eu/" class="txtlink" target="_blank" rel="noopener"> commodore-64 </a>
 		</p>
 		
-		<h2 style="color: #00CC55; font: bold;">Games</h2>
+		<h2 style="color: #588D43; font: bold;">Games</h2>
+		
+		<canvas id="gamesanimationCanvas" width="640" height="100" style="background-color: #6C5EB5; border:0px solid #588D43;">
+		Sorry, your browser does not support canvas.
+		</canvas>
+		
+		<script>
 			
-		<p style="font-size:16px; color: #00CC55; font: bold">
+		const gamesanimationcanvas = document.getElementById("gamesanimationCanvas");
+		const gamesanimationctx = gamesanimationcanvas.getContext("2d");
+
+		const planeimg = new Image();
+		
+		let x=-48, y=0
+		let speedX = 4
+		
+		const buildingimg = new Image();
+		
+		// Wait for BOTH images to load before starting
+		let loadedCount = 0;
+		const totalImages = 2;
+
+		function checkLoaded() {
+			loadedCount++;
+			if (loadedCount === totalImages) {
+			animate();
+			}
+		}
+		
+		planeimg.onload = checkLoaded;
+		buildingimg.onload = checkLoaded;
+		
+		planeimg.src="sprite-0001.png";
+		buildingimg.src="sprite-0002.png";
+		
+		/*
+		planeimg.onload = () => {
+		animate();
+		};
+		*/	
+		
+	
+		function animate() {
+			gamesanimationctx.clearRect(0,0, gamesanimationcanvas.width, gamesanimationcanvas.height);
+			
+			gamesanimationctx.drawImage(buildingimg, 500, 50, 48, 42);
+			
+			x += speedX;
+			
+			if (x - 48 + planeimg.width > gamesanimationcanvas.width) {
+				x = -48;
+			}
+		
+		gamesanimationctx.drawImage(planeimg, Math.round(x), y, 48, 42);
+
+		requestAnimationFrame(animate);
+		}
+ 
+	
+		</script>
+			
+		<p style="font-size:16px; color: #588D43; font: bold">
 			This section will contain a collection of my retro games.
 			<br>
 			Until I develop some games, here's a link to a browser based Commodore 64 emulator.
 		</p>
 		
 		<a href="https://c64online.com" class="canvaslink" target="_blank" rel="noopener">
-		<canvas id="gamesCanvas" width="150" height="200" style="border:6px solid #00CC55;">
+		<canvas id="gamesCanvas" width="150" height="200" style="border:6px solid #588D43;">
 		Sorry, your browser does not support canvas.
 		</canvas>
 		</a>
@@ -65,16 +123,16 @@
 		gamesctx.fillText("classics",75,140);
 		</script>
 		
-		<h2 style="color: #DD8855; font: bold;">
+		<h2 style="color: #6F4F25; font: bold;">
         Productivity and Finance Tools
         </h2>
 			
-		<p style="font-size:16px; color: #DD8855; font: bold";>
+		<p style="font-size:16px; color: #6F4F25; font: bold";>
 			This is a collection of my productivity and finance tools
 		</p>
 		
 		<a href="tax-calc.html" class="canvaslink">
-		<canvas id="taxcalcCanvas" width="150" height="200" style="border:6px solid #DD8855;">
+		<canvas id="taxcalcCanvas" width="150" height="200" style="border:6px solid #6F4F25;">
 		Sorry, your browser does not support canvas.
 		</canvas>
 		</a>
@@ -95,12 +153,12 @@
 		taxcalcctx.fillText("take-home pay.",75,160);
 		</script>
 		
-		<h2 style="color: #0088FF; font: bold;">
+		<h2 style="color: #6C5EB5; font: bold;">
 		Reading and Listening
 		</h2>
 		
 		<a href="books.html" class="canvaslink">
-		<canvas id="booksCanvas" width="150" height="200" style="border:6px solid #0088FF;">
+		<canvas id="booksCanvas" width="150" height="200" style="border:6px solid #6C5EB5;">
 		Sorry, your browser does not support canvas.
 		</canvas>
 		</a>
@@ -119,7 +177,7 @@
 		</script>
 		
 		<a href="podcasts.html" class="canvaslink">
-		<canvas id="podcastCanvas" width="150" height="200" style="border:6px solid #0088FF;">
+		<canvas id="podcastCanvas" width="150" height="200" style="border:6px solid #6C5EB5;">
 		Sorry, your browser does not support canvas.
 		</canvas>
 		</a>
@@ -139,12 +197,12 @@
 		podcastctx.fillText("in 2026",75,140);
 		</script>
         
-		<h2 style="color: #FF7777; font: bold;">
+		<h2 style="color: #9A6759; font: bold;">
         Knowledge base
         </h2>
 		
 		<a href="turkiye.html" class="canvaslink">
-		<canvas id="turkiyeCanvas" width="150" height="20" style="border:4px solid #FF7777;">
+		<canvas id="turkiyeCanvas" width="150" height="20" style="border:4px solid #9A6759;">
 		Sorry, your browser does not support canvas.
 		</canvas>	
 		</a>
@@ -163,7 +221,7 @@
         <br>
         
         <a href="https://solar.lowtechmagazine.com" class="canvaslink" target="_blank" rel="noopener">
-		<canvas id="ltmCanvas" width="150" height="20" style="border:4px solid #FF7777;">
+		<canvas id="ltmCanvas" width="150" height="20" style="border:4px solid #9A6759;">
 		Sorry, your browser does not support canvas.
 		</canvas>	
 		</a>

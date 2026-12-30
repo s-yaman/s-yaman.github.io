@@ -1,8 +1,8 @@
 		.style0 {
 		margin-top: 0;
 		margin-bottom: 0;
-		background-color: #EEEE77;
-		color: #CC44CC;
+		background-color: #B8C76F;
+		color: #6F3D86;
 		font-family: "Times New Roman", Times, serif;
 		font-weight: 700;
 		padding: 10px;
@@ -12,11 +12,12 @@
 		margin-top: 0;
 		margin-bottom: 0;
 		background-color: #000000;
-		color: #EEEE77;
+		color: #B8C76F;
 		font-family: "Times New Roman", Times, serif;
 		font-weight: 600;
 		padding: 20px;
 		text-align: center;
+		line-height: 1.6;
 		}
 		.style2 {
 		margin-top: 0;
@@ -41,8 +42,8 @@
 		.style4 {
 		margin-top: 0;
 		margin-bottom: 0;
-		background-color: #BBBBBB;
-		color: #880000;
+		background-color: #959595;
+		color: #68372B;
 		font-family: "Times New Roman", Times, serif;
 		font-weight: 600;
 		padding: 20px;
@@ -60,8 +61,8 @@
 		line-height: 1.6;
 		}
 		.canvaslink {
-		background-color: #EEEE77;
-		color: #CC44CC;
+		background-color: #B8C76F;
+		color: #6F3D86;
 		padding: 0px 0px;
 		text-align: center;
 		text-decoration: none;
@@ -69,11 +70,11 @@
 		line-height: 0;
 		}
 		.canvaslink:hover, .canvaslink:active {
-		background-color: #AAFF66;
+		background-color: #9AD284;
 		}
 		.giflink {
-		background-color: #EEEE77;
-		color: #CC44CC;
+		background-color: #B8C76F;
+		color: #6F3D86;
 		padding: 2px 2px;
 		text-align: center;
 		text-decoration: none;
@@ -81,25 +82,25 @@
 		line-height: 0;
 		}
 		.giflink:hover, .giflink:active {
-		background-color: #AAFF66;
+		background-color: #9AD284;
 		}
 		.txtlink {
-		background-color: #AAFFEE;
+		background-color: #70A4B2;
 		color: #664400;
 		padding: 1px 6px;
 		text-align: center;
 		text-decoration: none;
 		display: inline-block;
-		line-height: 1.6;
+		line-height: 1;
 		}
 		.txtlink:hover, .txtlink:active {
-		background-color: #0088FF;
+		background-color: #6C5EB5;
 		}
 		.style6 {
 		margin-top: 0;
 		margin-bottom: 0;
 		background-color: #000000;
-		color: 	#00CC55;
+		color: 	#588D43;
 		font-family: "Times New Roman", Times, serif;
 		font-weight: 600;
 		padding: 20px;
