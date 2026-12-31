@@ -48,14 +48,16 @@
 
 		const planeimg = new Image();
 		
-		let x=-48, y=0
+		let x=-48, y=0, sr=x, dr=y+15
 		let speedX = 4
+		let speedR = 8, dropR = 1
 		
 		const buildingimg = new Image();
+		const rocketimg = new Image();
 		
 		// Wait for BOTH images to load before starting
 		let loadedCount = 0;
-		const totalImages = 2;
+		const totalImages = 3;
 
 		function checkLoaded() {
 			loadedCount++;
@@ -65,10 +67,12 @@
 		}
 		
 		planeimg.onload = checkLoaded;
+		rocketimg.onload = checkLoaded;
 		buildingimg.onload = checkLoaded;
 		
 		planeimg.src="sprite-0001.png";
 		buildingimg.src="sprite-0002.png";
+		rocketimg.src="sprite-0003.png";
 		
 		/*
 		planeimg.onload = () => {
@@ -80,15 +84,20 @@
 		function animate() {
 			gamesanimationctx.clearRect(0,0, gamesanimationcanvas.width, gamesanimationcanvas.height);
 			
-			gamesanimationctx.drawImage(buildingimg, 500, 50, 48, 42);
+			gamesanimationctx.drawImage(buildingimg, 440, 55, 48, 42);
 			
 			x += speedX;
+			sr += speedR
+			dr += dropR;
 			
 			if (x - 48 + planeimg.width > gamesanimationcanvas.width) {
 				x = -48;
+				sr = x;
+				dr = y+15;
 			}
 		
 		gamesanimationctx.drawImage(planeimg, Math.round(x), y, 48, 42);
+		gamesanimationctx.drawImage(rocketimg, Math.round(sr), dr, 48, 42);
 
 		requestAnimationFrame(animate);
 		}
@@ -123,6 +132,7 @@
 		gamesctx.fillText("classics",75,140);
 		</script>
 		
+		<!--
 		<h2 style="color: #6F4F25; font: bold;">
         Productivity and Finance Tools
         </h2>
@@ -152,6 +162,7 @@
 		taxcalcctx.fillText("and estimate your",75,140);
 		taxcalcctx.fillText("take-home pay.",75,160);
 		</script>
+		-->
 		
 		<h2 style="color: #6C5EB5; font: bold;">
 		Reading and Listening
@@ -196,45 +207,7 @@
 		podcastctx.fillText("that I've listened to",75,120);
 		podcastctx.fillText("in 2026",75,140);
 		</script>
-        
-		<h2 style="color: #9A6759; font: bold;">
-        Knowledge base
-        </h2>
-		
-		<a href="turkiye.html" class="canvaslink">
-		<canvas id="turkiyeCanvas" width="150" height="20" style="border:4px solid #9A6759;">
-		Sorry, your browser does not support canvas.
-		</canvas>	
-		</a>
-		
-		<script>
-		const turkiyecanvas = document.getElementById("turkiyeCanvas");
-		const turkiyectx = turkiyecanvas.getContext("2d");
-
-		turkiyectx.font = "bold 16px 'Times New Roman'";
-		turkiyectx.fillStyle = "#880000";
-		turkiyectx.textAlign = "center";
-		turkiyectx.fillText("Turkiye",75,15);
-		</script>
-        
-        <br>
-        <br>
-        
-        <a href="https://solar.lowtechmagazine.com" class="canvaslink" target="_blank" rel="noopener">
-		<canvas id="ltmCanvas" width="150" height="20" style="border:4px solid #9A6759;">
-		Sorry, your browser does not support canvas.
-		</canvas>	
-		</a>
-		
-		<script>
-		const ltmcanvas = document.getElementById("ltmCanvas");
-		const ltmctx = ltmcanvas.getContext("2d");
-
-		ltmctx.font = "bold 16px 'Times New Roman'";
-		ltmctx.fillStyle = "#880000";
-		ltmctx.textAlign = "center";
-		ltmctx.fillText("Low Tech Magazine",75,15);
-		</script>
-        
+           
 	</body>
+	
 </html>
