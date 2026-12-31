@@ -38,11 +38,9 @@
 		These are the <a href="web-resource.html" class="txtlink">resources </a> that I'm using to build and host this website.
 		</p>
 		<p style="font-size: 18px; font: bold">
-		I will be adding to this site as I learn HTML, CSS and JavaScript.
+		I will be adding retro inspired games to this site as I learn HTML, CSS and JavaScript.
 		<br>
-		It will consist of retro inspired games,
-		<br>
-		as well as sections about what I read and listen to.
+		Check out the <a href="site-updates.html" class="txtlink"> site updates </a> section for more details and what's upcoming.
 		</p>
 		
 		<h2 style="color: #588D43; font: bold;">Games</h2>
@@ -58,16 +56,17 @@
 
 		const planeimg = new Image();
 		
-		let x=-48, y=0, sr=x, dr=y+15
+		let x=-48, y=0, mx=x, my=y+15, ex=-48, ey=-21
 		let speedX = 4
-		let speedR = 8, dropR = 1
+		let speedM = 8, dropM = 1
 		
 		const buildingimg = new Image();
-		const rocketimg = new Image();
+		const missileimg = new Image();
+		const explosionimg = new Image();
 		
 		// Wait for BOTH images to load before starting
 		let loadedCount = 0;
-		const totalImages = 3;
+		const totalImages = 4;
 
 		function checkLoaded() {
 			loadedCount++;
@@ -77,12 +76,14 @@
 		}
 		
 		planeimg.onload = checkLoaded;
-		rocketimg.onload = checkLoaded;
+		missileimg.onload = checkLoaded;
 		buildingimg.onload = checkLoaded;
+		explosionimg.onload = checkLoaded;
 		
 		planeimg.src="sprite-0001.png";
 		buildingimg.src="sprite-0002.png";
-		rocketimg.src="sprite-0003.png";
+		missileimg.src="sprite-0003.png";
+		explosionimg.src="sprite-0004.png";
 		
 		/*
 		planeimg.onload = () => {
@@ -97,18 +98,32 @@
 			gamesanimationctx.drawImage(buildingimg, 440, 55, 48, 42);
 			
 			x += speedX;
-			sr += speedR
-			dr += dropR;
+			mx += speedM
+			my += dropM;
 			
 			if (x - 48 + planeimg.width > gamesanimationcanvas.width) {
 				x = -48;
-				sr = x;
-				dr = y+15;
+				mx = x;
+				my = y+15;
+				ex = -48
+				ey = -21
 			}
+			
+			/*
+			if (mx - 48 === 440) {
+				ex = 440;
+				ey = 55;
+			}
+			*/
 		
 		gamesanimationctx.drawImage(planeimg, Math.round(x), y, 48, 42);
-		gamesanimationctx.drawImage(rocketimg, Math.round(sr), dr, 48, 42);
-
+		gamesanimationctx.drawImage(missileimg, Math.round(mx), my, 48, 42);
+		/*gamesanimationctx.drawImage(explosionimg, Math.round(ex), ey, 48, 42);*/
+			
+		if (mx - 48 > 416) {
+				gamesanimationctx.drawImage(explosionimg, 440, 55, 48, 42);
+			}	
+			
 		requestAnimationFrame(animate);
 		}
  
