@@ -13,16 +13,36 @@
 	<body class ="style1">
 	
 	<h1 class="style0">Nineties Web</h1>
-		<p>
+		<!--<p>
 		<img src="under-construction.gif" alt="Under construction gif">
 		</p>
 		<p>
 			<a href="index.html" class="giflink">
 			<img src="exit.gif">
 			</a>
-		</p>
+		</p>-->
+		
+		<br>
+		
+		<a href="index.html" class="canvaslink">
+		<canvas id="exitCanvas" width="80" height="30" style="border:3px solid #6F3D86;">
+		Sorry, your browser does not support canvas.
+		</canvas>
+		</a>
+		
+		<script>
+		const exitcanvas = document.getElementById("exitCanvas");
+		const exitctx = exitcanvas.getContext("2d");
+
+		exitctx.font = "bold 24px 'Times New Roman'";
+		exitctx.fillStyle = "#6F3D86";
+		exitctx.textAlign = "center";
+		exitctx.textBaseline = "middle"; 
+		exitctx.fillText("Exit",40,15);
+		</script>
+		
 		<h2 style="font: bold">
-		Welcome to website!
+		Welcome to my website!
 		</p>
 		<p style="font-size: 18px; font: bold">
         This site is inspired by the nineties web and the Commodore 64.

@@ -16,12 +16,25 @@
 		<br>
 		<br>
 		
-		<a href="home.html" class="giflink">
-			<img src="enter.gif">
-		</a>
-		
 		<p>This site is optimised for desktop viewing.</p>
 		<p>Mobile users, rotate your device to landscape and enter at your own risk.</p>
+		
+		<a href="home.html" class="canvaslink">
+		<canvas id="enterCanvas" width="200" height="50" style="border:6px solid #6F3D86;">
+		Sorry, your browser does not support canvas.
+		</canvas>
+		</a>
+		
+		<script>
+		const entercanvas = document.getElementById("enterCanvas");
+		const enterctx = entercanvas.getContext("2d");
+
+		enterctx.font = "bold 36px 'Times New Roman'";
+		enterctx.fillStyle = "#6F3D86";
+		enterctx.textAlign = "center";
+		enterctx.textBaseline = "middle"; 
+		enterctx.fillText("Enter",100,25);
+		</script>
 		
 	</body>
 </html>

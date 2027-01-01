@@ -14,21 +14,30 @@
 	
 	<h1 class="style0">Nineties Web</h1>
 	
+	<br>
+	
+	<nav>
+		<a href="home.html" class="canvaslink">
+		<canvas id="homeCanvas" width="80" height="30" style="border:3px solid #6F3D86;">
+		Sorry, your browser does not support canvas.
+		</canvas>
+		</a>
+		
+		<script>
+		const homecanvas = document.getElementById("homeCanvas");
+		const homectx = homecanvas.getContext("2d");
+
+		homectx.font = "bold 24px 'Times New Roman'";
+		homectx.fillStyle = "#6F3D86";
+		homectx.textAlign = "center";
+		homectx.textBaseline = "middle"; 
+		homectx.fillText("Home",40,15);
+		</script>
+		</nav>
+		
 		<h2>
 		Building and hosting a website
 		</h2>
-	
-		<nav>
-			<a href="home.html" class="giflink">
-			<img src="home.gif" alt="Home gif">
-			</a>
-		</nav>
-	
-		<img src="under-construction-1.gif" alt="Under construction gif">
-		
-		<br>
-		<br>
-		<br>
 		
 		<main>
 			<section class="style4">
@@ -60,14 +69,27 @@
 		</p>
 		</section>
 		</main>
-		<br>
+		
 		<br>
 		<br>
 	
 		<nav>
-			<a href="home.html" class="giflink">
-			<img src="back.gif" alt="Back gif">
-			</a>
+		<a href="home.html" class="canvaslink">
+		<canvas id="backCanvas" width="80" height="30" style="border:3px solid #6F3D86;">
+		Sorry, your browser does not support canvas.
+		</canvas>
+		</a>
+		
+		<script>
+		const backcanvas = document.getElementById("backCanvas");
+		const backctx = backcanvas.getContext("2d");
+
+		backctx.font = "bold 24px 'Times New Roman'";
+		backctx.fillStyle = "#6F3D86";
+		backctx.textAlign = "center";
+		backctx.textBaseline = "middle"; 
+		backctx.fillText("Back",40,15);
+		</script>
 		</nav>
 		
 	</body>

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+	<head>
+	
+	<meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    
+    <title>Nineties Web</title>
+	
+	</head>
+	
+	<body class="style1">
+	
+	<h1 class="style0">Nineties Web</h1>
+	
+	<br>
+	
+	<nav>
+		<a href="home.html" class="canvaslink">
+		<canvas id="homeCanvas" width="80" height="30" style="border:3px solid #6F3D86;">
+		Sorry, your browser does not support canvas.
+		</canvas>
+		</a>
+		
+		<script>
+		const homecanvas = document.getElementById("homeCanvas");
+		const homectx = homecanvas.getContext("2d");
+
+		homectx.font = "bold 24px 'Times New Roman'";
+		homectx.fillStyle = "#6F3D86";
+		homectx.textAlign = "center";
+		homectx.textBaseline = "middle"; 
+		homectx.fillText("Home",40,15);
+		</script>
+		</nav>
+	
+		<h2>
+		Site updates
+		</h2>
+		
+		<main>
+			<section class="style4">
+			<h3>About this site</h3>
+			<p>
+			This site was first published on 3 December 2026 with a vibe coded tax calculator, links to games, book authors and podcasts.
+			<br> 
+			At the time my plan was to focus on retro games as well as productivity and finance tools.
+			<br>
+			Since then it has gone through multiple itterations. After Christams I decided to focus on retro games and remove the productivity and finance tools.
+			<br>
+			I have kept the sections on what I read and listen to.
+			</p>
+			</section>
+			<br>
+			<section class="style4">
+			<h3>Updates</h3>
+			<p>
+			Between Christams and the New Year I made the follwoing updates:
+			<ul>
+				<li>Updated the intro.</li>
+				<li>Removed the productivity and finance tools, and konwledge base sections</li>
+				<li>Updated the colour pallette from the colour pallete on <a href="https://www.c64-wiki.com" class="txtlink" target="_blank" rel="noopener">C64 Wiki</a>
+				to the colour pallette on <a href="https://pixelsynth.art/palettes/commodore-64" class="txtlink" target="_blank" rel="noopener">PixelSynth</a></li>
+				<li>Added animation to the games section on the home page.</li>
+				<li>Added the site updates page.</li>
+			</ul>
+			</section>
+			<br>
+			<section class="style4">
+			<h3>Upcoming</h3>
+			<ul>
+				<li>Update the gifs to use my own rather than those on <a href="https://gifcities.org" class="txtlink" target="_blank" rel="noopener">GifCities</a></li>
+			</ul>
+			</section>
+		</main>
+		<br>
+		<br>
+	
+		<nav>
+		<a href="home.html" class="canvaslink">
+		<canvas id="backCanvas" width="80" height="30" style="border:3px solid #6F3D86;">
+		Sorry, your browser does not support canvas.
+		</canvas>
+		</a>
+		
+		<script>
+		const backcanvas = document.getElementById("backCanvas");
+		const backctx = backcanvas.getContext("2d");
+
+		backctx.font = "bold 24px 'Times New Roman'";
+		backctx.fillStyle = "#6F3D86";
+		backctx.textAlign = "center";
+		backctx.textBaseline = "middle"; 
+		backctx.fillText("Back",40,15);
+		</script>
+		</nav>
+		
+	</body>
+</html>
