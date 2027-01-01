@@ -41,29 +41,36 @@
 		exitctx.fillText("Exit",40,15);
 		</script>
 		
+		<br>
+		<br>
+		
+		<section style="border: 6px, solid, #B8C76F">
 		<h2 style="font: bold">
 		Welcome to my website!
 		</p>
 		<p style="font-size: 18px; font: bold">
         This site is inspired by the nineties web and the Commodore 64.
-        <br>
-        Information related to the Commodore 64 can be found at 
 		<br>
-		<a href="https://www.c64-wiki.com" class="txtlink" target="_blank" rel="noopener"> C64 Wiki </a> or <a href="https://www.commodore-64.eu/" class="txtlink" target="_blank" rel="noopener"> commodore-64 </a>
+		The colours used by this website are from the Commodore 64 colour pallette.
 		<br>
-		The colours used by this website are from the Commodore 64 colour pallette,
-		<br>
-		which can be found at <a href="https://pixelsynth.art/palettes/commodore-64" class="txtlink" target="_blank" rel="noopener"> PixelSynth </a>
-		<br>
-		These are the <a href="web-resource.html" class="txtlink">resources </a> that I'm using to build and host this website.
+		All sprites and gifs on this site are created by me.
 		</p>
 		<p style="font-size: 18px; font: bold">
 		I will be adding retro inspired games to this site as I learn HTML, CSS and JavaScript.
-		<br>
-		Check out the <a href="site-updates.html" class="txtlink"> site updates </a> section for more details and what's upcoming.
 		</p>
+		<p style="font-size: 18px; font: bold">
+		<a href="site-updates.html" class="txtlink">Site updates</a>
+		<br>
+		<a href="web-resource.html" class="txtlink">Building and hosting a website</a>
+		<br>
+		<a href="https://www.c64-wiki.com" class="txtlink" target="_blank" rel="noopener">C64 Wiki</a>
+		<a href="https://www.commodore-64.eu/" class="txtlink" target="_blank" rel="noopener"> commodore-64 </a>
+		<a href="https://pixelsynth.art/palettes/commodore-64" class="txtlink" target="_blank" rel="noopener">C64 colour pallette at PixelSynth</a>
+		</p>
+		</section>
 		
-		<h2 style="color: #588D43; font: bold;">Games</h2>
+		<section style="border: 6px, solid, #9A6759">
+		<h2 style="color: #9A6759; font: bold;">Games</h2>
 		
 		<canvas id="gamesanimationCanvas" width="640" height="100" style="background-color: #6C5EB5; border:0px solid #588D43;">
 		Sorry, your browser does not support canvas.
@@ -149,14 +156,14 @@
  
 		</script>
 			
-		<p style="font-size:16px; color: #588D43; font: bold">
+		<p style="font-size:16px; color: #9A6759; font: bold">
 			This section will contain a collection of my retro games.
 			<br>
 			Until I develop some games, here's a link to a browser based Commodore 64 emulator.
 		</p>
 		
 		<a href="https://c64online.com" class="canvaslink" target="_blank" rel="noopener">
-		<canvas id="gamesCanvas" width="150" height="200" style="border:6px solid #588D43;">
+		<canvas id="gamesCanvas" width="150" height="200" style="border:6px solid #9A6759;">
 		Sorry, your browser does not support canvas.
 		</canvas>
 		</a>
@@ -166,7 +173,7 @@
 		const gamesctx = gamescanvas.getContext("2d");
 
 		gamesctx.font = "bold 24px 'Times New Roman'";
-		gamesctx.fillStyle = "#880000";
+		gamesctx.fillStyle = "#9A6759";
 		gamesctx.textAlign = "center";
 		gamesctx.fillText("C64Online",75,50);
 		gamesctx.font = "16px 'Times New Roman'";
@@ -175,13 +182,15 @@
 		gamesctx.fillText("Commodore 64",75,120);
 		gamesctx.fillText("classics",75,140);
 		</script>
+		</section>
 		
-		<h2 style="color: #6C5EB5; font: bold;">
+		<section style="border: 6px, solid, #70A4B2">
+		<h2 style="color: #70A4B2; font: bold;">
 		Reading and Listening
 		</h2>
 		
 		<a href="books.html" class="canvaslink">
-		<canvas id="booksCanvas" width="150" height="200" style="border:6px solid #6C5EB5;">
+		<canvas id="booksCanvas" width="150" height="200" style="border:6px solid #70A4B2;">
 		Sorry, your browser does not support canvas.
 		</canvas>
 		</a>
@@ -191,7 +200,7 @@
 		const booksctx = bookscanvas.getContext("2d");
 
 		booksctx.font = "bold 24px 'Times New Roman'";
-		booksctx.fillStyle = "#880000";
+		booksctx.fillStyle = "#70A4B2";
 		booksctx.textAlign = "center";
 		booksctx.fillText("Books",75,50);
 		booksctx.font = "18px 'Times New Roman'";
@@ -200,7 +209,7 @@
 		</script>
 		
 		<a href="podcasts.html" class="canvaslink">
-		<canvas id="podcastCanvas" width="150" height="200" style="border:6px solid #6C5EB5;">
+		<canvas id="podcastCanvas" width="150" height="200" style="border:6px solid #70A4B2;">
 		Sorry, your browser does not support canvas.
 		</canvas>
 		</a>
@@ -210,7 +219,7 @@
 		const podcastctx = podcastcanvas.getContext("2d");
 
 		podcastctx.font = "bold 24px 'Times New Roman'";
-		podcastctx.fillStyle = "#880000";
+		podcastctx.fillStyle = "#70A4B2";
 		podcastctx.textAlign = "center";
 		podcastctx.fillText("Podcasts",75,50);
 		podcastctx.font = "18px 'Times New Roman'";
@@ -219,6 +228,7 @@
 		podcastctx.fillText("that I've listened to",75,120);
 		podcastctx.fillText("in 2026",75,140);
 		</script>
+        </section   
            
 	</body>
 	

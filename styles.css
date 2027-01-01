@@ -29,11 +29,11 @@
 		padding: 20px;
 		text-align: center;
 		}
-		.style3 {
+		.stylebrcy {
 		margin-top: 0;
 		margin-bottom: 0;
-		background-color: #FFFACD;
-		color: #000000;
+		background-color: #433900;
+		color: #70A4B2;
 		font-family: "Times New Roman", Times, serif;
 		font-weight: 600;
 		padding: 20px;
@@ -61,7 +61,7 @@
 		line-height: 1.6;
 		}
 		.canvaslink {
-		background-color: #B8C76F;
+		background-color: #000000;
 		color: #6F3D86;
 		padding: 0px 0px;
 		text-align: center;
@@ -70,7 +70,7 @@
 		line-height: 0;
 		}
 		.canvaslink:hover, .canvaslink:active {
-		background-color: #9AD284;
+		background-color: #B8C76F;
 		}
 		.giflink {
 		background-color: #B8C76F;
